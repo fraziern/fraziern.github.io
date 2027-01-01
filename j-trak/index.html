@@ -72,7 +72,8 @@ strong { white-space: nowrap; }
     <h1>I made an app<a class="star" href="#ai" aria-label="Footnote">*</a> to help my four and five ball juggling</h1>
     <p>My throws kept wandering. So I made <strong>J-Trak</strong>: it watches me juggle through my phone's camera and shows me where every throw peaked. Maybe it'll help you too.</p>
     <p>It's free and open source.</p>
-    <p class="get"><a class="btn" href="https://github.com/fraziern/j-trak/releases">Download for Android</a></p>
+    <p class="get"><a class="btn" href="https://github.com/fraziern/j-trak/releases/latest">Download for Android</a></p>
+    <p>Version 0.9.0, the first release, came out on January 1, 2027. <a href="https://github.com/fraziern/j-trak/releases/tag/v0.9.0">Release notes</a></p>
     <p class="note" id="ai">* With a lot of help from AI. The drops are all mine.</p>
   </div>
   <svg class="doodle" viewBox="0 0 360 400" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Marker drawing of a juggler with four balls, each side's throws peaking inside a circle.">
@@ -167,18 +168,20 @@ strong { white-space: nowrap; }
   <div>
     <h2>Get it on your phone</h2>
     <ol>
-      <li>On your phone, open the releases page and download the newest .apk file.</li>
-      <li>Open the file. Android will ask if you want to allow the install, because it isn't from the Play Store.</li>
+      <li>On your phone, open the <a href="https://github.com/fraziern/j-trak/releases/latest">latest release</a> and download the .apk file (about 56 MB).</li>
+      <li>Open the file. If Android asks, allow your browser to install unknown apps. It asks because it isn't from the Play Store.</li>
       <li>Start J-Trak and allow the camera. A short tutorial walks you through the first round.</li>
     </ol>
-    <p class="get"><a class="btn" href="https://github.com/fraziern/j-trak/releases">Download for Android</a></p>
+    <p>J-Trak doesn't update itself, so check back for new versions. Installing one over the old one keeps your history.</p>
+    <p class="get"><a class="btn" href="https://github.com/fraziern/j-trak/releases/latest">Download for Android</a></p>
   </div>
   <div>
     <h2>Before you try it</h2>
     <ul>
       <li>You don't need special balls, but I've only tested it with the balls I have, in the colors I have.</li>
-      <li>You need Android 8.0 or newer on a 64-bit ARM phone. I've only tested it on my own phone.</li>
+      <li>You need Android 8.0 or newer on a 64-bit ARM phone, with a front camera that ideally records at 60 fps. I've only tested it on my own phone, a Galaxy Z Fold 7.</li>
       <li>There's a five-ball setting, but I haven't tested it with real five-ball juggling. Five is still the goal.</li>
+      <li>Phones get warm in long rounds, and then tracking slows down. Unplug the phone and rest between rounds.</li>
     </ul>
   </div>
 </section>
@@ -186,18 +189,17 @@ strong { white-space: nowrap; }
 <section class="last" id="help">
   <div>
     <h2>Help me make it more accurate</h2>
-    <!-- Delete this note once the feature is released and the upload page works. -->
-    <p class="note red">This isn't in the app yet. I'm still working on it.</p>
     <p>J-Trak learned to spot juggling balls from videos of me, in my rooms, with my balls. Yours will be different, and it will miss some. If it does, a video of that round is the most useful thing you can send me.</p>
-    <p>I'd use your video only to train and test J-Trak, and I won't publish it. The ball detector that learns from it is public, like the rest of the app.</p>
+    <p>I'll use your video only to train and test J-Trak, and I won't publish it. The ball detector that learns from it is public, like the rest of the app.</p>
+    <p>If you can juggle five or more, I'd especially like to see it.</p>
   </div>
   <div>
-    <h2>How sending a video will work</h2>
+    <h2>How to send a video</h2>
     <ol>
-      <li>In Settings, open Help improve tracking and switch on recording. Then play a round of about a minute.</li>
-      <li>Choose that round and watch what you're about to send. There's no sound in it. Everyone in it has to be 18 or older and OK with you sending it.</li>
-      <li>Save it as a file, then upload it from your browser. The app never sends anything by itself.</li>
-      <li>Keep the ID in the file's name. If you change your mind, send me the ID and I'll delete your video. Anything the detector already learned from it stays.</li>
+      <li>In Settings, open Help improve tracking and switch on Record the camera in rounds. Then play a round of about a minute.</li>
+      <li>Open Help improve tracking again, choose that round, and watch what you're about to send. There's no sound in it. Everyone in it has to be 18 or older and OK with you sending it.</li>
+      <li>Save it as a file, then upload it at <a href="https://submit.jtrak.app">submit.jtrak.app</a>. It's about 120 MB a minute, so use Wi-Fi. You don't need an account. The app never sends anything by itself.</li>
+      <li>Keep the ID in the file's name. If you change your mind, enter the ID on the same page to delete your video. Anything the detector already learned from it stays.</li>
     </ol>
   </div>
 </section>

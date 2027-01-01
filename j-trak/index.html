@@ -26,7 +26,7 @@ h1, h2 { font-family: var(--hand); font-weight: 700; line-height: 1.15; text-wra
 h1 { font-size: clamp(34px, 5vw, 52px); }
 h2 { font-size: clamp(26px, 3vw, 32px); }
 p, li { max-width: 60ch; }
-p + p, h1 + p, h2 + p, h2 + ul, h2 + ol { margin-top: 14px; }
+p + p, h1 + p, h2 + p, h2 + ul, h2 + ol, ol + p { margin-top: 14px; }
 ul, ol { padding-left: 1.3em; }
 li + li { margin-top: 8px; }
 a { color: var(--blue); text-underline-offset: 3px; }
@@ -38,7 +38,7 @@ img { display: block; width: 100%; height: auto; }
 .intro { display: grid; gap: 24px; align-items: center; padding: 32px 0 56px; }
 .doodle { width: 100%; max-width: 330px; margin: 0 auto; }
 .doodle text { font: 500 19px var(--hand); fill: var(--pen); }
-.get { margin-top: 26px; }
+p.get { margin-top: 26px; }
 .btn { display: inline-block; padding: 13px 22px; border-radius: 8px; background: var(--blue); color: #fff; font-weight: 700; text-decoration: none; }
 .btn:hover { background: #174cae; }
 
